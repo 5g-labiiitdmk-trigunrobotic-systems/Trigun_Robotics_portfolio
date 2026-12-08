@@ -799,7 +799,7 @@ const products = [
   },
   {
     title: "Current — Secure Messenger",
-    category: "Defense",
+    category: "IT",
     description: "End-to-end encrypted messenger with zero server-side storage, voice/video calling, and full data privacy by design.",
     detail: `
 
@@ -1049,7 +1049,7 @@ const products = [
 
 const FILTER_CATEGORIES = [
   "All", "Drones", "Defense", "Agriculture", "Navigation",
-  "Healthcare", "IoT", "Wellness", "Fitness", "Maintenance",
+  "Healthcare", "IoT", "IT", "Wellness", "Fitness", "Maintenance",
 ];
 
 /* ---------- About focus pillars ---------- */
